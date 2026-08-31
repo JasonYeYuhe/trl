@@ -232,3 +232,6 @@ from trl.experimental.new_trainer import NewTrainer
 ## 开源许可证
 
 本项目源码基于 [Apache-2.0 开源许可证](LICENSE) 发布。
+---
+
+> 💡 **文档维护说明**：本中文文档由社区志愿者（@JasonYeYuhe）翻译维护，最后同步更新于 2026年8月31日。如发现内容与官方英文原版存在差异或新特性滞后，欢迎提交 PR 共同完善！
